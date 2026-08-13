@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\BuildingBlocks\Application\Mortgage.BuildingBlocks.Application.csproj" />
+    <ProjectReference Include="..\Mortgage.Applications.Domain\Mortgage.Applications.Domain.csproj" />
+    <ProjectReference Include="..\Mortgage.Applications.Contracts\Mortgage.Applications.Contracts.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Abstractions\Persistence\" />
+    <Folder Include="Abstractions\Services\" />
+    <Folder Include="Applications\Commands\" />
+    <Folder Include="Applications\Dtos\" />
+    <Folder Include="Applications\Queries\" />
+    <Folder Include="Applications\Validators\" />
+    <Folder Include="Borrowers\Commands\" />
+    <Folder Include="Borrowers\Dtos\" />
+    <Folder Include="Borrowers\Queries\" />
+    <Folder Include="Borrowers\Validators\" />
+    <Folder Include="Products\Commands\" />
+    <Folder Include="Products\Dtos\" />
+    <Folder Include="Products\Queries\" />
+    <Folder Include="Products\Validators\" />
+    <Folder Include="Timeline\Dtos\" />
+    <Folder Include="Timeline\Queries\" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
